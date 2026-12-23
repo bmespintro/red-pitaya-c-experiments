@@ -81,8 +81,13 @@ int main() {
   benchmark_read(HK_ID, "ID");
   benchmark_read(HK_DNA_LO, "DNA_LO");
   benchmark_read(HK_DNA_HI, "DNA_HI");
+  benchmark_read(HK_DIR_N, "DIR_N");
+  benchmark_read(HK_OUT_N, "OUT_N");
+  benchmark_read(HK_IN_N, "IN_N");
   benchmark_read(HK_LED, "LED");
 
+  benchmark_read(HK_DIR_N, 0x00, "DIR_N");
+  benchmark_read(HK_OUT_N, 0x00, "OUT_N");
   benchmark_write(HK_LED, 0xFF, "LED");
 
   return 0;
