@@ -76,7 +76,7 @@ int main() {
     return 1;
   }
 
-  *hk = map; // Set the map value
+  hk = map; // Set the map value
 
   benchmark_read(HK_ID, "ID");
   benchmark_read(HK_DNA_LO, "DNA_LO");
