@@ -86,8 +86,8 @@ int main() {
   benchmark_read(HK_IN_N, "IN_N");
   benchmark_read(HK_LED, "LED");
 
-  benchmark_read(HK_DIR_N, 0x00, "DIR_N");
-  benchmark_read(HK_OUT_N, 0x00, "OUT_N");
+  benchmark_write(HK_DIR_N, 0x00, "DIR_N");
+  benchmark_write(HK_OUT_N, 0x00, "OUT_N");
   benchmark_write(HK_LED, 0xFF, "LED");
 
   return 0;
