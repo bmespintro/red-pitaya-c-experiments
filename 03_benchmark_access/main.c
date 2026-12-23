@@ -35,7 +35,7 @@ double benchmark_read(uint32_t offset, char *comment) {
               1e-9 * (double)(t1.tv_nsec - t0.tv_nsec);
 
   // Return results
-  printf("Read test (%s): %lf ns/read\n", comment, dt);
+  printf("Read test (%s): %lf ns/read\n", comment, dt / N * 1e9);
   return dt;
 }
 
@@ -52,7 +52,7 @@ double benchmark_write(uint32_t offset, uint32_t value, char *comment) {
               1e-9 * (double)(t1.tv_nsec - t0.tv_nsec);
 
   // Return results
-  printf("Write test (%s): %lf ns/write\n", comment, dt);
+  printf("Write test (%s): %lf ns/write\n", comment, dt / N * 1e9);
   return dt;
 }
 
